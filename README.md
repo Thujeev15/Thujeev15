@@ -1,109 +1,140 @@
 # 👋 Hi, I'm Thujeev Kamaleswaran
 
-### Aspiring AIML Engineer | Software Developer | SLIIT Undergraduate
+### Aspiring AI/ML Engineer | Software Developer | SLIIT Undergraduate
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Aspiring+AIML+Engineer;Software+Developer;Machine+Learning+Enthusiast;Building+Innovative+Solutions;Always+Learning+and+Growing" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Aspiring+AI%2FML+Engineer;Software+Developer;Full+Stack+Developer;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Real+Solutions" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Thujeev15">
+    <img src="https://komarev.com/ghpvc/?username=Thujeev15&label=Profile%20Views&color=00D9FF&style=flat-square" alt="Profile Views"/>
+  </a>
+  <img src="https://img.shields.io/github/followers/Thujeev15?label=Followers&style=flat-square&color=00D9FF" alt="GitHub Followers"/>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-🎓 I am **Thujeev Kamaleswaran**, an undergraduate student at **Sri Lanka Institute of Information Technology (SLIIT)**.
+I'm **Thujeev Kamaleswaran**, an Information Technology undergraduate at **Sri Lanka Institute of Information Technology (SLIIT)**, passionate about building innovative software solutions and exploring the world of Artificial Intelligence.
 
-💡 Passionate about **Artificial Intelligence, Machine Learning, Software Engineering, and Full-Stack Development**.
+- 🎓 Undergraduate student at SLIIT, Sri Lanka.
+- 💻 Interested in Software Engineering and Full-Stack Development.
+- 🤖 Passionate about Artificial Intelligence and Machine Learning.
+- 🌱 Continuously improving my problem-solving and technical skills.
+- 🔍 Exploring modern technologies and developing practical applications.
+- 🎯 Working towards becoming a skilled AI/ML Engineer and Software Developer.
 
-🎯 My ultimate goal is to become a highly skilled **AIML Engineer** and **Software Developer**, creating intelligent systems that solve real-world problems.
-
-🌱 Currently learning and exploring:
-
-* Artificial Intelligence & Machine Learning
-* Data Structures & Algorithms
-* Software Engineering Principles
-* Web Development
-* Cloud Computing
-* Deep Learning
+**My Mission:** To combine software engineering and artificial intelligence to develop intelligent, scalable, and meaningful solutions that solve real-world problems.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,cpp,c,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,cpp,c,html,css&theme=dark" />
 </p>
 
-### Frameworks & Technologies
+### Frameworks & Libraries
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,bootstrap,git,github,mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=spring,react,nodejs,bootstrap&theme=dark" />
 </p>
 
-### Tools
+### Databases & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,figma,linux,postman" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github&theme=dark" />
 </p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,idea,figma,linux,postman&theme=dark" />
+</p>
+
+---
+
+## 🧠 Areas of Interest
+
+<p>
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Exploring-00D9FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Exploring-00D9FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Software%20Engineering-Interested-00D9FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Full%20Stack%20Development-Interested-00D9FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-Future%20Focus-00D9FF?style=for-the-badge" />
+</p>
+
+---
+
+## 💻 Featured Projects
+
+Here are some of the projects I have worked on:
+
+| Project | Description | Technologies |
+|---|---|---|
+| RideLink | Backend-focused ride-sharing application | Java, MySQL |
+| Neirah CRM | Customer Relationship Management system | Next.js, NestJS, MongoDB |
+| Tourist Guide System | Tourist trip booking application | Java, JavaScript, MySQL |
+| Food Ordering App | Mobile food ordering application | MERN, React Native |
+| Hospital Management System | Hospital management application | Java, Spring Boot, MySQL |
+
+*Explore my repositories to discover more projects and implementations.*
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Thujeev15&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thujeev15&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img width="90%" src="https://streak-stats.demolab.com?user=Thujeev15&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 My Goals
 
-* ✅ Master Python Programming
-* ✅ Build Advanced AI/ML Projects
-* ✅ Contribute to Open Source
-* ✅ Strengthen Data Structures & Algorithms
-* ✅ Develop Full-Stack Applications
-* 🎯 Secure a Professional Software Engineering Internship
-* 🎯 Become an AIML Specialist
-
----
-
-## 🏆 Achievements & Vision
-
-> "Technology is best when it empowers people and solves meaningful problems."
-
-I am committed to continuous learning, innovation, and building impactful software solutions. Every project I work on is a step toward becoming a world-class AI Engineer and Software Developer.
+- 📚 Strengthen Data Structures and Algorithms.
+- 🤖 Develop practical Artificial Intelligence and Machine Learning projects.
+- 💻 Build scalable Full-Stack applications.
+- ☁️ Improve knowledge of Cloud Computing and DevOps.
+- 🌍 Contribute to Open Source projects.
+- 🚀 Gain professional industry experience.
+- 🎓 Become a skilled AI/ML Engineer.
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Let's Connect
 
-<p align="left">
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
+<p align="center">
+  <a href="https://linkedin.com/in/thujeev-kamaleswaran">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:thujeev.kamaleswaran@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Thujeev15">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+  <i>"Building today, innovating tomorrow."</i>
 </p>
 
 <h3 align="center">
-🚀 Future AIML Engineer | 💻 Software Developer | 🎓 SLIIT Undergraduate
+  🚀 Aspiring AI/ML Engineer | 💻 Software Developer
 </h3>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=100&section=footer" width="100%" />
+</p>
