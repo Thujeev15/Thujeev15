@@ -1,12 +1,12 @@
 
 <!-- ===================================================== -->
-<!--                 THUJEEV KAMALESWARAN                  -->
+<!--              THUJEEV KAMALESWARAN                     -->
 <!--              PREMIUM GITHUB PROFILE                   -->
 <!-- ===================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&text=THUJEEV%20KAMALESWARAN&fontSize=43&fontColor=ffffff&color=0:080B16,50:102A43,100:00B4D8&stroke=00D9FF&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20ASPIRING%20AI%2FML%20ENGINEER&descSize=14&descAlignY=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&text=THUJEEV%20KAMALESWARAN&fontSize=43&fontColor=000000&color=0:00D9FF,50:38BDF8,100:E0F2FE&stroke=38BDF8&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20ASPIRING%20AI%2FML%20ENGINEER&descSize=14&descColor=102A43&descAlignY=65" width="100%" />
 
 <br/>
 
@@ -40,11 +40,13 @@ I enjoy working across the software development lifecycle, from designing backen
 
 **What drives me**
 
-- Building practical software applications.
-- Exploring Artificial Intelligence & Machine Learning.
-- Understanding scalable backend architectures.
-- Learning modern development technologies.
-- Solving real-world problems through technology.
+- 🎓 Information Technology Undergraduate at SLIIT
+- 💻 Interested in Software Engineering and Full-Stack Development
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🌱 Continuously learning and building practical projects
+- 🎯 Aspiring AI/ML Engineer and Software Developer
+
+> My goal is to combine software engineering and artificial intelligence to build intelligent, scalable and meaningful solutions.
 
 <br clear="right"/>
 
@@ -128,7 +130,7 @@ A mobile food ordering solution with menu browsing, cart management, authenticat
 ### 05. Hospital Management System
 **Application Development**
 
-A web-based hospital management application designed to support healthcare administration workflows.
+A web-based hospital management application designed to support hospital administration workflows.
 
 `Java` `Spring Boot` `MySQL`
 
