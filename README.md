@@ -89,10 +89,6 @@ Backend-focused ride-sharing application developed as a university group project
 
 `Java` `MySQL` `Postman` `Swagger` `Git`
 
-### Neirah CRM
-A modern Customer Relationship Management platform for managing leads, customers, teams and business workflows.
-
-`Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `Docker`
 
 ### Tourist Guide System
 A tourism-oriented trip booking application with an interactive interface and AI chatbot.
