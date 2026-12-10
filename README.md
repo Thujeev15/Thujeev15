@@ -106,12 +106,7 @@ A ride-sharing application focused on backend functionality, service development
 
 `Java` `MySQL` `Postman` `Swagger` `Git`
 
-### 02. Neirah CRM
-**Full-Stack Development · CRM Platform**
 
-A modern CRM platform designed to manage leads, customers, team members, permissions and business workflows.
-
-`Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `Docker`
 
 ### 03. Tourist Guide System
 **Web Application · Tourism Technology**
