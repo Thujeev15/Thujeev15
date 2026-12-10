@@ -1,162 +1,204 @@
 
+<!-- ===================================================== -->
+<!--                 THUJEEV KAMALESWARAN                  -->
+<!--              PREMIUM GITHUB PROFILE                   -->
+<!-- ===================================================== -->
+
 <div align="center">
 
-# THUJEEV KAMALESWARAN
-
-### AI/ML ENGINEER IN THE MAKING · SOFTWARE DEVELOPER
-
-Building intelligent solutions through software engineering and emerging technologies.
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&text=THUJEEV%20KAMALESWARAN&fontSize=43&fontColor=ffffff&color=0:080B16,50:102A43,100:00B4D8&stroke=00D9FF&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20ASPIRING%20AI%2FML%20ENGINEER&descSize=14&descAlignY=65" width="100%" />
 
 <br/>
 
 <a href="https://github.com/Thujeev15">
-  <img src="https://img.shields.io/badge/GitHub-Thujeev15-181717?style=flat-square&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://linkedin.com/in/thujeev-kamaleswaran">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:thujeev.kamaleswaran@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:142D45,100:101827&height=2&section=header" width="100%" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Modern+Software+Solutions;Exploring+Artificial+Intelligence;Developing+Full+Stack+Applications;Turning+Ideas+Into+Technology" />
 
 </div>
 
-## About Me
+---
 
-I'm **Thujeev Kamaleswaran**, an Information Technology undergraduate at **Sri Lanka Institute of Information Technology (SLIIT)** with a strong interest in software development, artificial intelligence and machine learning.
+## 01 / PROFILE
 
-I enjoy transforming ideas into practical applications, exploring modern technologies and continuously improving my engineering skills.
+<img align="right" width="280" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thujeev15&layout=donut&theme=transparent&hide_border=true&title_color=38BDF8&text_color=CBD5E1" />
 
-- 🎓 Information Technology Undergraduate at SLIIT
-- 💻 Interested in Software Engineering and Full-Stack Development
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🌱 Continuously learning and building practical projects
-- 🎯 Aspiring AI/ML Engineer and Software Developer
+### Hello, I'm Thujeev 👋
 
-> My goal is to combine software engineering and artificial intelligence to build intelligent, scalable and meaningful solutions.
+An Information Technology undergraduate at **Sri Lanka Institute of Information Technology (SLIIT)** with a passion for engineering software, exploring intelligent systems and building technology-driven solutions.
+
+I enjoy working across the software development lifecycle, from designing backend architectures to developing user-focused applications.
+
+**What drives me**
+
+- Building practical software applications.
+- Exploring Artificial Intelligence & Machine Learning.
+- Understanding scalable backend architectures.
+- Learning modern development technologies.
+- Solving real-world problems through technology.
+
+<br clear="right"/>
 
 ---
 
-## Technical Expertise
+## 02 / TECHNOLOGY STACK
 
-**Programming Languages**
+### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,js,cpp,c,html,css" />
+<img src="https://skillicons.dev/icons?i=python,java,js,cpp,c,html,css&theme=dark" />
 </p>
 
-**Frameworks & Libraries**
+### Frameworks & Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,react,nodejs,bootstrap" />
+<img src="https://skillicons.dev/icons?i=spring,react,nextjs,nodejs,nestjs,bootstrap&theme=dark" />
 </p>
 
-**Databases & Infrastructure**
+### Databases & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,git,github&theme=dark" />
 </p>
 
-**Development Tools**
+### Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,idea,figma,linux,postman" />
+<img src="https://skillicons.dev/icons?i=vscode,idea,figma,linux,postman,githubactions&theme=dark" />
 </p>
 
 ---
 
-## Areas of Interest
+## 03 / ENGINEERING INTERESTS
 
-| Domain | Focus |
-|---|---|
+<div align="center">
+
+| AREA | EXPLORING |
+|:---|:---|
 | Artificial Intelligence | Intelligent Applications |
-| Machine Learning | Predictive Models |
-| Software Engineering | Scalable Applications |
-| Full-Stack Development | Frontend & Backend |
-| Deep Learning | Neural Networks |
-| Cloud & DevOps | Deployment & Automation |
+| Machine Learning | Predictive Modeling |
+| Software Engineering | Architecture & Design |
+| Backend Development | APIs & Distributed Systems |
+| Full-Stack Development | End-to-End Applications |
+| Cloud & DevOps | Automation & Deployment |
+
+</div>
 
 ---
 
-## Selected Projects
+## 04 / FEATURED PROJECTS
 
-### RideLink
-Backend-focused ride-sharing application developed as a university group project.
+### 01. RideLink
+**Backend Engineering · University Group Project**
+
+A ride-sharing application focused on backend functionality, service development and collaborative software engineering.
 
 `Java` `MySQL` `Postman` `Swagger` `Git`
 
+### 02. Neirah CRM
+**Full-Stack Development · CRM Platform**
 
-### Tourist Guide System
-A tourism-oriented trip booking application with an interactive interface and AI chatbot.
+A modern CRM platform designed to manage leads, customers, team members, permissions and business workflows.
+
+`Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `Docker`
+
+### 03. Tourist Guide System
+**Web Application · Tourism Technology**
+
+A trip booking platform designed to improve tourism experiences through interactive features and an AI chatbot.
 
 `Java` `JavaScript` `HTML` `CSS` `MySQL`
 
-### Food Ordering Mobile App
-A mobile food ordering application with menu management, cart functionality and REST API integration.
+### 04. Food Ordering Application
+**Mobile Development · MERN Stack**
 
-`MERN` `React Native` `JWT`
+A mobile food ordering solution with menu browsing, cart management, authentication and REST API integration.
 
-### Hospital Management System
-A web-based application designed to support hospital management operations.
+`MongoDB` `Express` `React` `Node.js` `React Native`
+
+### 05. Hospital Management System
+**Application Development**
+
+A web-based hospital management application designed to support healthcare administration workflows.
 
 `Java` `Spring Boot` `MySQL`
 
----
-
-## GitHub Analytics
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Thujeev15&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thujeev15&layout=compact&theme=github_dark&hide_border=true" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Thujeev15&theme=github-dark-blue&hide_border=true" />
+<a href="https://github.com/Thujeev15?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
+</a>
 
 </div>
 
 ---
 
-## Current Goals
-
-- Strengthen Data Structures and Algorithms.
-- Build practical AI/ML applications.
-- Improve Full-Stack development expertise.
-- Explore Deep Learning and modern AI technologies.
-- Develop scalable software systems.
-- Improve Cloud Computing and DevOps skills.
-- Contribute to open-source projects.
-
----
-
-## Let's Connect
+## 05 / GITHUB ANALYTICS
 
 <div align="center">
 
-I'm always interested in connecting with developers, learning new technologies and exploring opportunities to collaborate.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Thujeev15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thujeev15&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Thujeev15&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=888888" />
+
+</div>
+
+---
+
+## 06 / CURRENT FOCUS
+
+```text
+01  Data Structures & Algorithms
+02  Artificial Intelligence & Machine Learning
+03  Advanced Backend Engineering
+04  Full-Stack Application Development
+05  Cloud Computing & DevOps
+06  Open Source Contributions
+```
+
+---
+
+## 07 / CONNECT WITH ME
+
+<div align="center">
+
+### Let's build something meaningful.
+
+Open to learning, collaboration and connecting with the developer community.
 
 <br/>
 
 <a href="https://github.com/Thujeev15">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://linkedin.com/in/thujeev-kamaleswaran">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:thujeev.kamaleswaran@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**Building today. Innovating tomorrow.**
+<img src="https://komarev.com/ghpvc/?username=Thujeev15&style=flat-square&color=0E7490&label=PROFILE+VIEWS" />
 
-<img src="https://komarev.com/ghpvc/?username=Thujeev15&style=flat-square&color=64748b&label=PROFILE+VIEWS" />
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:102A43,100:080B16&height=120&section=footer" width="100%" />
+
+**BUILD · LEARN · INNOVATE**
 
 </div>
