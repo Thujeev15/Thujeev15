@@ -40,7 +40,7 @@ I enjoy working across the software development lifecycle, from designing backen
 
 **What drives me**
 
-- 🎓 Information Technology Undergraduate at SLIIT
+- 🎓  Undergraduate at SLIIT
 - 💻 Interested in Software Engineering and Full-Stack Development
 - 🤖 Exploring Artificial Intelligence and Machine Learning
 - 🌱 Continuously learning and building practical projects
