@@ -44,7 +44,7 @@ I enjoy working across the software development lifecycle, from designing backen
 - 💻 Interested in Software Engineering and Full-Stack Development
 - 🤖 Exploring Artificial Intelligence and Machine Learning
 - 🌱 Continuously learning and building practical projects
-- 🎯 Aspiring AI/ML Engineer and Software Developer
+- 🎯 Aspiring AI/ML Engineer 
 
 > My goal is to combine software engineering and artificial intelligence to build intelligent, scalable and meaningful solutions.
 
