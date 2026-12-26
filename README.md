@@ -196,6 +196,6 @@ Open to learning, collaboration and connecting with the developer community.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:102A43,100:080B16&height=120&section=footer" width="100%" />
 
-**BUILD · LEARN · INNOVATE**
+
 
 </div>
