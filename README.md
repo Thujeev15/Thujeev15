@@ -115,7 +115,7 @@ A trip booking platform designed to improve tourism experiences through interact
 
 `Java` `JavaScript` `HTML` `CSS` `MySQL`
 
-### 04. Food Ordering Application
+### 04. Food Ordering Mobile Application
 **Mobile Development · MERN Stack**
 
 A mobile food ordering solution with menu browsing, cart management, authentication and REST API integration.
