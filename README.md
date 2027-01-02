@@ -108,7 +108,7 @@ A ride-sharing application focused on backend functionality, service development
 
 
 
-### 03. Tourist Guide System
+### 03. Smart Tourist Guide System
 **Web Application · Tourism Technology**
 
 A trip booking platform designed to improve tourism experiences through interactive features and an AI chatbot.
